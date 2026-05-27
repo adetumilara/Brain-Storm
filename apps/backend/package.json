@@ -3,10 +3,10 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "start:dev": "nest start --watch",
-    "build": "nest build",
+    "start:dev": "node init && nest start --watch",
+    "build": "node init && nest build",
     "export:openapi": "EXPORT_OPENAPI=true node dist/main --export-openapi",
-    "start:prod": "node dist/main",
+    "start:prod": "node init && node dist/main",
     "lint": "eslint src --ext .ts",
     "lint:fix": "eslint src --ext .ts --fix",
     "format:check": "prettier --check .",
