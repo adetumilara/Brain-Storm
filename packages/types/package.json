@@ -12,8 +12,8 @@
     }
   },
   "scripts": {
-    "build": "tsc",
-    "build:watch": "tsc --watch",
+    "build": "node init && tsc",
+    "build:watch": "node init && tsc --watch",
     "lint": "eslint src --ext .ts",
     "typecheck": "tsc --noEmit"
   },
